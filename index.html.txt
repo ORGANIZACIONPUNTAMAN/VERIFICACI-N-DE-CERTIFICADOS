@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verificación de Certificado</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.overlay {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #00c9a7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00a58c;
+}
+
+.instructions {
+    margin-top: 25px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.gallery {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    height: 80px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+<div class="overlay">
+    <div class="container">
+        <h1>Verificación de Certificado</h1>
+        <p>Ingrese el código único de su certificado para validar su autenticidad.</p>
+
+        <input type="text" placeholder="Ejemplo: CERT-12345">
+        <button>Verificar</button>
+
+        <div class="instructions">
+            <h3>Indicaciones:</h3>
+            <ul>
+                <li>Ingrese el código exactamente como aparece en su certificado.</li>
+                <li>Verifique que no haya espacios adicionales.</li>
+                <li>Si tiene problemas, contacte con la organización.</li>
+            </ul>
+        </div>
+
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+        </div>
+
+        <div class="footer">
+            © 2026 Organización - Todos los derechos reservados
+        </div>
+    </div>
+</div>
+</body>
+</html>
